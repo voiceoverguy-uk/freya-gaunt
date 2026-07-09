@@ -38,7 +38,7 @@ export default function Home() {
               <span className="italic font-medium text-foreground/70">Gaunt.</span>
             </h1>
 
-            <div className="space-y-6 text-base sm:text-lg text-foreground/80 font-sans leading-relaxed max-w-xl">
+            <div className="space-y-6 text-base sm:text-lg text-foreground/80 font-sans leading-relaxed max-w-2xl">
               <p>
                 Every story has to start somewhere. Right now, this space is like the first page of a new notebook—clean, quiet, and waiting for the right words.
               </p>
