@@ -1,0 +1,1 @@
+- [Vercel monorepo deploy](vercel-monorepo-deploy.md) — publishing one artifact to Vercel needs a root vercel.json scoping the build; root `pnpm build` builds all artifacts and fails on siblings.
