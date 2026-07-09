@@ -20,7 +20,7 @@ export default function Home() {
               <span className="font-serif italic text-lg opacity-80">F.G.</span>
             </div>
             <div className="text-xs uppercase tracking-[0.2em] font-medium text-muted-foreground">
-              Est. 2024
+              Est. 2012
             </div>
           </header>
 
