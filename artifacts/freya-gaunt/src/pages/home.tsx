@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, PenTool } from 'lucide-react';
+import { PenTool } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -44,20 +44,8 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Action / Future */}
-            <div className="mt-12 md:mt-16 flex flex-col sm:flex-row gap-6 items-start sm:items-center">
-              <a 
-                href="mailto:hello@freyagaunt.com" 
-                className="group flex items-center gap-3 text-sm font-medium hover:text-primary transition-colors duration-300"
-              >
-                <div className="w-10 h-10 rounded-full border border-border flex items-center justify-center group-hover:border-primary transition-colors duration-300">
-                  <Mail className="w-4 h-4" />
-                </div>
-                <span className="tracking-wide">Say hello</span>
-              </a>
-
-              <div className="hidden sm:block w-[1px] h-10 bg-border" />
-
+            {/* Future */}
+            <div className="mt-12 md:mt-16 flex items-center">
               <div className="flex items-center gap-3 text-sm font-medium text-muted-foreground">
                 <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center">
                   <PenTool className="w-4 h-4 opacity-70" />

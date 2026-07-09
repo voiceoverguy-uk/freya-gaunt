@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://freyagaunt.com/sitemap.xml
