@@ -4,6 +4,13 @@ import { PenTool } from 'lucide-react';
 export default function Home() {
   return (
     <div className="min-h-[100dvh] w-full bg-background text-foreground relative selection:bg-primary/20 selection:text-foreground">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <img
+          src={`${import.meta.env.BASE_URL}apple-artwork.webp`}
+          alt=""
+          className="absolute right-0 top-40 w-[85%] max-w-[600px] opacity-30 mix-blend-multiply sm:right-[5%] sm:top-28 sm:w-[55%]"
+        />
+      </div>
       {/* Decorative vertical line */}
       <div className="absolute left-6 md:left-12 lg:left-24 top-0 bottom-0 w-[1px] bg-border opacity-50 hidden sm:block" />
 
